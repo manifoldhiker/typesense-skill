@@ -4,6 +4,12 @@ An AI [agent skill](https://agentskills.io/home) that allows you to interact wit
 
 ## Setup
 
+Clone this repo. Or install in one command with [skills.sh](https://skills.sh/):
+
+```bash
+npx skills add https://github.com/manifoldhiker/typesense-skill
+```
+
 1. Set environment variables:
 
 ```bash
